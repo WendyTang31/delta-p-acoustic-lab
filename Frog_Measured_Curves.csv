@@ -1,0 +1,212 @@
+paper_figure,curve,frequency_hz,response_db,meaning
+2D,open,1400.92,-22.778,TM velocity dB re 1 mm/s
+2D,open,1599.36,-18.332,TM velocity dB re 1 mm/s
+2D,open,1800.75,-16.706,TM velocity dB re 1 mm/s
+2D,open,1999.6,-14.008,TM velocity dB re 1 mm/s
+2D,open,2199.99,-12.024,TM velocity dB re 1 mm/s
+2D,open,2398.12,-11.747,TM velocity dB re 1 mm/s
+2D,open,2598.12,-10.12,TM velocity dB re 1 mm/s
+2D,open,2801.88,-8.454,TM velocity dB re 1 mm/s
+2D,open,2998.31,-6.905,TM velocity dB re 1 mm/s
+2D,open,3198.71,-4.644,TM velocity dB re 1 mm/s
+2D,open,3401.98,-5.278,TM velocity dB re 1 mm/s
+2D,open,3601.5,-4.168,TM velocity dB re 1 mm/s
+2D,open,3801.01,-3.889,TM velocity dB re 1 mm/s
+2D,open,3999.2,-3.85,TM velocity dB re 1 mm/s
+2D,open,4201.15,-2.541,TM velocity dB re 1 mm/s
+2D,open,4399.9,-3.095,TM velocity dB re 1 mm/s
+2D,open,4600.86,-2.898,TM velocity dB re 1 mm/s
+2D,open,4796.24,-3.73,TM velocity dB re 1 mm/s
+2D,open,4999.92,-2.66,TM velocity dB re 1 mm/s
+2D,open,5500.98,-2.302,TM velocity dB re 1 mm/s
+2D,open,5996.51,-1.43,TM velocity dB re 1 mm/s
+2D,open,6496.72,1.031,TM velocity dB re 1 mm/s
+2D,open,6995.17,2.341,TM velocity dB re 1 mm/s
+2D,open,7497.27,-1.033,TM velocity dB re 1 mm/s
+2D,open,7998.26,-1.986,TM velocity dB re 1 mm/s
+2D,open,8506.67,-5.834,TM velocity dB re 1 mm/s
+2D,open,9005.4,-8.135,TM velocity dB re 1 mm/s
+2D,open,9504.44,-11.073,TM velocity dB re 1 mm/s
+2D,open,10000.0,-11.587,TM velocity dB re 1 mm/s
+2D,open,10505.16,-9.485,TM velocity dB re 1 mm/s
+2D,open,11001.97,-9.563,TM velocity dB re 1 mm/s
+2D,open,11504.67,-10.556,TM velocity dB re 1 mm/s
+2D,open,11993.22,-12.461,TM velocity dB re 1 mm/s
+2D,open,12502.73,-13.493,TM velocity dB re 1 mm/s
+2D,open,12993.44,-13.214,TM velocity dB re 1 mm/s
+2D,open,13503.42,-11.985,TM velocity dB re 1 mm/s
+2D,open,14012.21,-11.866,TM velocity dB re 1 mm/s
+2D,open,14495.06,-11.747,TM velocity dB re 1 mm/s
+2D,open,14994.29,-12.223,TM velocity dB re 1 mm/s
+2D,open,14994.29,-12.142,TM velocity dB re 1 mm/s
+2D,open,15996.5,-13.611,TM velocity dB re 1 mm/s
+2D,open,17013.33,-14.128,TM velocity dB re 1 mm/s
+2D,open,18010.79,-13.769,TM velocity dB re 1 mm/s
+2D,open,19008.87,-13.889,TM velocity dB re 1 mm/s
+2D,open,20000.0,-13.095,TM velocity dB re 1 mm/s
+2D,open,21010.67,-15.237,TM velocity dB re 1 mm/s
+2D,open,22003.94,-16.826,TM velocity dB re 1 mm/s
+2D,open,23009.72,-19.881,TM velocity dB re 1 mm/s
+2D,open,23986.43,-18.373,TM velocity dB re 1 mm/s
+2D,open,25005.04,-13.016,TM velocity dB re 1 mm/s
+2D,open,25986.43,-14.961,TM velocity dB re 1 mm/s
+2D,open,27006.82,-15.674,TM velocity dB re 1 mm/s
+2D,open,28024.89,-15.754,TM velocity dB re 1 mm/s
+2D,open,28990.12,-19.047,TM velocity dB re 1 mm/s
+2D,open,29989.59,-24.404,TM velocity dB re 1 mm/s
+2D,open,31023.0,-26.348,TM velocity dB re 1 mm/s
+2D,open,31992.99,-28.333,TM velocity dB re 1 mm/s
+2D,open,32993.89,-25.0,TM velocity dB re 1 mm/s
+2D,open,34026.66,-22.738,TM velocity dB re 1 mm/s
+2D,open,34983.47,-22.421,TM velocity dB re 1 mm/s
+2D,open,36021.57,-23.095,TM velocity dB re 1 mm/s
+2D,open,37034.47,-26.19,TM velocity dB re 1 mm/s
+2D,open,38017.06,-29.523,TM velocity dB re 1 mm/s
+2D,open,39026.41,-28.61,TM velocity dB re 1 mm/s
+2D,open,40001.35,-28.81,TM velocity dB re 1 mm/s
+2D,open,40997.84,-29.047,TM velocity dB re 1 mm/s
+2D,open,42022.03,-29.919,TM velocity dB re 1 mm/s
+2D,open,43003.11,-29.284,TM velocity dB re 1 mm/s
+2D,open,44008.6,-31.746,TM velocity dB re 1 mm/s
+2D,open,45036.81,-34.125,TM velocity dB re 1 mm/s
+2D,open,46018.68,-31.348,TM velocity dB re 1 mm/s
+2D,open,47023.51,-31.19,TM velocity dB re 1 mm/s
+2D,open,48046.26,-33.373,TM velocity dB re 1 mm/s
+2D,closed,1400.92,-33.65,TM velocity dB re 1 mm/s
+2D,closed,1599.36,-31.746,TM velocity dB re 1 mm/s
+2D,closed,1800.75,-32.063,TM velocity dB re 1 mm/s
+2D,closed,1999.6,-32.66,TM velocity dB re 1 mm/s
+2D,closed,2199.99,-34.205,TM velocity dB re 1 mm/s
+2D,closed,2398.12,-35.713,TM velocity dB re 1 mm/s
+2D,closed,2598.12,-34.879,TM velocity dB re 1 mm/s
+2D,closed,2801.88,-33.253,TM velocity dB re 1 mm/s
+2D,closed,2998.31,-32.261,TM velocity dB re 1 mm/s
+2D,closed,3198.71,-30.079,TM velocity dB re 1 mm/s
+2D,closed,3401.98,-31.23,TM velocity dB re 1 mm/s
+2D,closed,3601.5,-30.515,TM velocity dB re 1 mm/s
+2D,closed,3801.01,-29.126,TM velocity dB re 1 mm/s
+2D,closed,3999.2,-27.697,TM velocity dB re 1 mm/s
+2D,closed,4201.15,-25.793,TM velocity dB re 1 mm/s
+2D,closed,4399.9,-24.882,TM velocity dB re 1 mm/s
+2D,closed,4600.86,-24.76,TM velocity dB re 1 mm/s
+2D,closed,4796.24,-24.485,TM velocity dB re 1 mm/s
+2D,closed,4999.92,-23.532,TM velocity dB re 1 mm/s
+2D,closed,5500.98,-22.025,TM velocity dB re 1 mm/s
+2D,closed,5996.51,-19.722,TM velocity dB re 1 mm/s
+2D,closed,6496.72,-15.557,TM velocity dB re 1 mm/s
+2D,closed,6995.17,-14.564,TM velocity dB re 1 mm/s
+2D,closed,7497.27,-15.795,TM velocity dB re 1 mm/s
+2D,closed,7998.26,-13.214,TM velocity dB re 1 mm/s
+2D,closed,8506.67,-12.182,TM velocity dB re 1 mm/s
+2D,closed,9005.4,-12.342,TM velocity dB re 1 mm/s
+2D,closed,9504.44,-12.539,TM velocity dB re 1 mm/s
+2D,closed,10000.0,-9.207,TM velocity dB re 1 mm/s
+2D,closed,10505.16,-6.905,TM velocity dB re 1 mm/s
+2D,closed,11001.97,-6.588,TM velocity dB re 1 mm/s
+2D,closed,11504.67,-5.874,TM velocity dB re 1 mm/s
+2D,closed,11993.22,-5.754,TM velocity dB re 1 mm/s
+2D,closed,12502.73,-3.572,TM velocity dB re 1 mm/s
+2D,closed,12993.44,-1.508,TM velocity dB re 1 mm/s
+2D,closed,13503.42,0.713,TM velocity dB re 1 mm/s
+2D,closed,14012.21,1.666,TM velocity dB re 1 mm/s
+2D,closed,14495.06,2.776,TM velocity dB re 1 mm/s
+2D,closed,14994.29,3.055,TM velocity dB re 1 mm/s
+2D,closed,15996.5,3.65,TM velocity dB re 1 mm/s
+2D,closed,17013.33,4.165,TM velocity dB re 1 mm/s
+2D,closed,18010.79,4.007,TM velocity dB re 1 mm/s
+2D,closed,19008.87,3.61,TM velocity dB re 1 mm/s
+2D,closed,20000.0,3.61,TM velocity dB re 1 mm/s
+2D,closed,21010.67,3.729,TM velocity dB re 1 mm/s
+2D,closed,22003.94,2.221,TM velocity dB re 1 mm/s
+2D,closed,23009.72,-0.159,TM velocity dB re 1 mm/s
+2D,closed,23986.43,-1.865,TM velocity dB re 1 mm/s
+2D,closed,25005.04,-2.818,TM velocity dB re 1 mm/s
+2D,closed,25986.43,-4.445,TM velocity dB re 1 mm/s
+2D,closed,27006.82,-6.588,TM velocity dB re 1 mm/s
+2D,closed,28024.89,-8.69,TM velocity dB re 1 mm/s
+2D,closed,28990.12,-11.111,TM velocity dB re 1 mm/s
+2D,closed,29989.59,-12.144,TM velocity dB re 1 mm/s
+2D,closed,31023.0,-12.223,TM velocity dB re 1 mm/s
+2D,closed,31992.99,-14.484,TM velocity dB re 1 mm/s
+2D,closed,32993.89,-17.738,TM velocity dB re 1 mm/s
+2D,closed,34026.66,-19.881,TM velocity dB re 1 mm/s
+2D,closed,34983.47,-21.15,TM velocity dB re 1 mm/s
+2D,closed,36021.57,-23.294,TM velocity dB re 1 mm/s
+2D,closed,37034.47,-26.031,TM velocity dB re 1 mm/s
+2D,closed,38017.06,-26.983,TM velocity dB re 1 mm/s
+2D,closed,39026.41,-29.047,TM velocity dB re 1 mm/s
+2D,closed,40001.35,-28.413,TM velocity dB re 1 mm/s
+2D,closed,40997.84,-30.477,TM velocity dB re 1 mm/s
+2D,closed,42022.03,-30.239,TM velocity dB re 1 mm/s
+2D,closed,43003.11,-30.912,TM velocity dB re 1 mm/s
+2D,closed,44008.6,-33.174,TM velocity dB re 1 mm/s
+2D,closed,45036.81,-32.817,TM velocity dB re 1 mm/s
+2D,closed,46018.68,-34.959,TM velocity dB re 1 mm/s
+2D,closed,47023.51,-33.769,TM velocity dB re 1 mm/s
+2D,closed,48046.26,-33.411,TM velocity dB re 1 mm/s
+5,delta,1399.91,-10.856,measured closed/open amplitude ratio dB
+5,delta,1600.17,-13.414,measured closed/open amplitude ratio dB
+5,delta,1800.56,-15.319,measured closed/open amplitude ratio dB
+5,delta,1999.61,-18.625,measured closed/open amplitude ratio dB
+5,delta,2199.42,-22.176,measured closed/open amplitude ratio dB
+5,delta,2400.33,-23.971,measured closed/open amplitude ratio dB
+5,delta,2601.17,-24.747,measured closed/open amplitude ratio dB
+5,delta,2799.36,-24.747,measured closed/open amplitude ratio dB
+5,delta,2999.44,-25.346,measured closed/open amplitude ratio dB
+5,delta,3199.72,-25.427,measured closed/open amplitude ratio dB
+5,delta,3398.69,-25.917,measured closed/open amplitude ratio dB
+5,delta,3600.32,-26.353,measured closed/open amplitude ratio dB
+5,delta,3800.95,-25.209,measured closed/open amplitude ratio dB
+5,delta,3998.56,-23.863,measured closed/open amplitude ratio dB
+5,delta,4199.06,-23.237,measured closed/open amplitude ratio dB
+5,delta,4398.0,-21.768,measured closed/open amplitude ratio dB
+5,delta,4598.65,-21.863,measured closed/open amplitude ratio dB
+5,delta,4799.87,-20.734,measured closed/open amplitude ratio dB
+5,delta,5000.97,-20.87,measured closed/open amplitude ratio dB
+5,delta,5500.69,-19.713,measured closed/open amplitude ratio dB
+5,delta,5997.55,-18.271,measured closed/open amplitude ratio dB
+5,delta,6499.89,-16.584,measured closed/open amplitude ratio dB
+5,delta,7001.1,-16.91,measured closed/open amplitude ratio dB
+5,delta,7494.9,-14.747,measured closed/open amplitude ratio dB
+5,delta,7995.58,-11.224,measured closed/open amplitude ratio dB
+5,delta,8500.0,-6.34,measured closed/open amplitude ratio dB
+5,delta,8996.87,-4.204,measured closed/open amplitude ratio dB
+5,delta,9497.96,-1.482,measured closed/open amplitude ratio dB
+5,delta,10000.0,2.395,measured closed/open amplitude ratio dB
+5,delta,10492.48,2.558,measured closed/open amplitude ratio dB
+5,delta,10999.85,2.98,measured closed/open amplitude ratio dB
+5,delta,11490.64,4.694,measured closed/open amplitude ratio dB
+5,delta,11993.45,6.708,measured closed/open amplitude ratio dB
+5,delta,12496.26,9.932,measured closed/open amplitude ratio dB
+5,delta,12997.64,11.728,measured closed/open amplitude ratio dB
+5,delta,13495.01,12.681,measured closed/open amplitude ratio dB
+5,delta,13999.88,13.523,measured closed/open amplitude ratio dB
+5,delta,14497.72,14.544,measured closed/open amplitude ratio dB
+5,delta,14986.9,15.265,measured closed/open amplitude ratio dB
+5,delta,14986.9,15.17,measured closed/open amplitude ratio dB
+5,delta,15988.08,17.238,measured closed/open amplitude ratio dB
+5,delta,16996.73,18.259,measured closed/open amplitude ratio dB
+5,delta,17990.76,17.796,measured closed/open amplitude ratio dB
+5,delta,18992.24,17.497,measured closed/open amplitude ratio dB
+5,delta,19996.12,16.694,measured closed/open amplitude ratio dB
+5,delta,20980.9,18.966,measured closed/open amplitude ratio dB
+5,delta,21995.43,19.034,measured closed/open amplitude ratio dB
+5,delta,22978.09,19.715,measured closed/open amplitude ratio dB
+5,delta,23982.92,16.517,measured closed/open amplitude ratio dB
+5,delta,24987.67,10.204,measured closed/open amplitude ratio dB
+5,delta,25990.24,10.531,measured closed/open amplitude ratio dB
+5,delta,26986.3,9.088,measured closed/open amplitude ratio dB
+5,delta,27969.74,7.048,measured closed/open amplitude ratio dB
+5,delta,28990.63,7.918,measured closed/open amplitude ratio dB
+5,delta,29968.83,12.286,measured closed/open amplitude ratio dB
+5,delta,30980.86,14.109,measured closed/open amplitude ratio dB
+5,delta,31969.99,13.836,measured closed/open amplitude ratio dB
+5,delta,32965.26,7.252,measured closed/open amplitude ratio dB
+5,delta,33988.77,2.871,measured closed/open amplitude ratio dB
+5,delta,34983.43,1.266,measured closed/open amplitude ratio dB
+5,delta,35973.57,-0.19,measured closed/open amplitude ratio dB
+5,delta,36962.3,0.164,measured closed/open amplitude ratio dB
+5,delta,37977.18,2.517,measured closed/open amplitude ratio dB
+5,delta,38985.59,-0.407,measured closed/open amplitude ratio dB
+5,delta,39985.63,0.435,measured closed/open amplitude ratio dB
+5,delta,40021.92,0.368,measured closed/open amplitude ratio dB
